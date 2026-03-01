@@ -117,7 +117,8 @@ We will not bury meaningful changes in a general "we updated our privacy policy"
 
 Questions, concerns, requests, or general feedback:
 
-**Email:** [selects-marketing@shriansh.com]
+**Email:** [your-email@domain.com]
+**GitHub Issues:** [link to repo issues]
 
 We are a solo-developed app. Response times may be measured in days, not hours, but we do respond.
 
