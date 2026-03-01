@@ -1,132 +1,127 @@
-# Marketing Policy Overview
+# Marketing & Advertising Data Policy
 
-> *"In photography, 'selects' are the chosen few. We help you separate your masterpieces from the 'what was I thinking?'s."*
-
----
-
-## Who We Are
-
-**Selects** is an iOS photo culling app that does exactly one thing, brilliantly: helps you decide which of your 4,000 near-identical latte photos is *the* latte photo.
-
-Built for iPhone. Designed for the overwhelmed. Powered by on-device AI so Apple never sees your regrettable selfies either.
+**Effective Date:** March 1, 2026
+**App:** Selects — Photo Culling for iPhone
+**Developer:** Shriansh Shrivastava
 
 ---
 
-## Brand Voice
+## Overview
 
-We are **witty, direct, and a little self-aware.** Our users know their camera roll is a disaster — we're not here to shame them, we're here to fix it with them. Think less enterprise SaaS, more darkroom buddy who also happens to have a computer science degree.
+This policy explains how Selects collects, uses, and does **not** use your data for marketing and advertising purposes. We believe a good privacy policy should be readable by an actual human, so we wrote it that way.
 
-| ✅ We say | ❌ We don't say |
+The short version: **we don't use your data for advertising. We don't sell it. We barely collect any.**
+
+If you want the long version, keep reading.
+
+---
+
+## What Data We Collect
+
+### Data We Do Not Collect
+
+| Data Type | Collected? | Notes |
+|---|---|---|
+| Photos or photo content | ❌ No | All photo analysis runs on-device via Apple's Vision framework. Nothing leaves your phone. |
+| Camera roll metadata | ❌ No | Dates, locations, album names — none of this is transmitted or stored outside the app. |
+| Advertising identifiers (IDFA) | ❌ No | We do not request or read your device's advertising identifier. |
+| Precise location | ❌ No | We do not request location permissions. |
+| Contacts or calendar | ❌ No | Not requested, not accessed. |
+| Behavioral tracking across apps | ❌ No | We do not participate in cross-app tracking. |
+| Health or biometric data | ❌ No | |
+
+### Data We May Collect
+
+| Data Type | Collected? | How It's Used |
+|---|---|---|
+| Crash reports | ✅ Yes (if enabled) | Sent via Apple's standard crash reporting when you opt in to share diagnostics with developers. Used solely to fix bugs. |
+| App Store analytics | ✅ Yes (Apple-aggregated) | Apple provides anonymized, aggregated download and usage statistics to developers. We cannot identify individual users from this data. |
+| Support emails | ✅ If you contact us | If you email us for support, we keep that correspondence. We do not use it for marketing. |
+
+---
+
+## How We Use Data for Marketing
+
+We use **zero** individually identifiable user data for marketing purposes.
+
+We do not:
+
+- Build user profiles for targeted advertising
+- Share data with ad networks, data brokers, or marketing platforms
+- Use your photos, behavior, or device identifiers to serve you ads — in-app or elsewhere
+- Sell, license, or trade user data to any third party for any commercial purpose
+- Use retargeting pixels, tracking SDKs, or fingerprinting techniques
+
+We may use **Apple-aggregated, anonymized** App Store metrics (total downloads, general geographic region, retention rates) to understand whether the app is useful and to make decisions about future features. This data cannot be traced back to any individual.
+
+---
+
+## Third-Party SDKs & Advertising Networks
+
+Selects does not integrate any third-party advertising SDKs.
+
+There are no integrations with:
+
+- Google AdMob / Firebase Ads
+- Meta Audience Network
+- The Trade Desk, AppLovin, ironSource, Unity Ads, or similar networks
+- Any attribution or analytics SDK (Adjust, AppsFlyer, Branch, Amplitude, Mixpanel, etc.)
+
+The only third-party frameworks used are Apple's own system frameworks (Vision, Photos, PhotosUI, SwiftUI, AVFoundation), which are governed by Apple's Platform Privacy Policy.
+
+---
+
+## App Tracking Transparency (ATT)
+
+Selects does **not** present an App Tracking Transparency prompt because we do not track users. We have no reason to ask for permission to do something we don't do.
+
+Per Apple's ATT framework, tracking is defined as linking user or device data collected from the app with third-party data for advertising purposes, or sharing it with a data broker. We do neither.
+
+---
+
+## Children's Privacy
+
+Selects does not knowingly collect data from children under 13 (or the applicable age in your jurisdiction). The app has no account system, no social features, and no data collection mechanisms that would implicate COPPA or equivalent regulations.
+
+If you are a parent or guardian and believe a child has submitted personal information to us (e.g. via a support email), contact us at the address below and we will delete it promptly.
+
+---
+
+## Your Rights
+
+Even though we collect minimal data, you retain all applicable rights under GDPR, CCPA, and similar frameworks.
+
+| Right | How to Exercise It |
 |---|---|
-| *"Pick the winner, bin the sinners."* | *"Leverage AI-powered media asset optimization."* |
-| *"Nobody needs 15 shots of the same latte."* | *"Enhance your photographic workflow pipeline."* |
-| *"Your camera roll called. It's overwhelmed."* | *"Unlock premium content management synergies."* |
-
-Keep copy punchy. Keep jargon out. If it sounds like a VC pitch deck, rewrite it.
-
----
-
-## Core Messaging Pillars
-
-### 1. Speed
-Culling a camera roll used to take an afternoon. With Selects, swipe up to trash, swipe down to keep — it takes minutes. Your time is worth more than manually scrolling through 47 shots of a sunset.
-
-### 2. Confidence
-Our on-device Vision analysis flags blurry shots, closed eyes, and duplicates *before* you even look at them. You're not guessing. You're deciding.
-
-### 3. Safety
-Nothing gets deleted forever until *you* say so. The Holding Pen exists because we all have a moment of swipe-up regret. We planned for your worst days.
-
-### 4. Privacy
-Everything runs on your device. No uploads. No cloud processing. No subscription to an AI company that will definitely use your photos to train something. Your memories stay yours.
+| Access | Email us. We'll tell you what (little) we have. |
+| Deletion | Email us. If we have any support correspondence, we'll delete it. |
+| Opt-out of sale | We don't sell data. There's nothing to opt out of. |
+| Data portability | Same as access — email us. |
+| Withdraw consent | Uninstall the app. Seriously, that's it — there's no account or server-side state to unwind. |
 
 ---
 
-## Target Audience
+## Changes to This Policy
 
-**Primary:** iPhone users with 1,000+ photos who feel vague, low-grade anxiety every time they open their camera roll.
+If we ever add analytics, advertising, or any third-party data collection, we will:
 
-**Secondary:** Burst-mode enthusiasts, event photographers, and anyone who uses their phone as a scanner and has 300 receipts sitting next to their vacation photos.
+1. Update this policy **before** the feature ships
+2. Bump the **Effective Date** at the top
+3. Note the change in the relevant App Store release notes
 
-**Not our audience:** People who delete photos immediately after taking them. Both of them.
-
----
-
-## App Store & Promotional Copy Guidelines
-
-- **Tagline:** *"Swipe. Keep. Done."* — Short. Kinetic. Tells you exactly how it works.
-- **Screenshots:** Dark UI only. Show the swipe gesture with the red/green overlay in action. Show the cluster view. Show the heatmap. Beauty through utility.
-- **Keywords:** photo cleaner, camera roll organizer, photo culling, duplicate photo remover, photo manager, burst photo sorter
-- **Ratings prompt:** Ask only *after* a successful cull session. Never interrupt mid-swipe. Timing is everything.
-
-### What to Highlight
-
-- The **swipe-to-sort deck** — it's the entire UX thesis; lead with it
-- **Smart Clusters** — AI grouping burst shots is genuinely magical, not just marketing magic
-- **Zero permanent deletions** without review — this is the trust anchor
-- **Heatmap archive** — a beautiful, unexpected feature that deserves a screenshot slot
-
-### What to Downplay
-
-- Internal implementation details (Vision framework, EAR scores — nobody cares)
-- The word "AI" used alone without context — be specific: *"on-device analysis"*, *"automatic blur detection"*
+We will not bury meaningful changes in a general "we updated our privacy policy" notification. If something substantive changes about how we handle data, we'll say what changed and why.
 
 ---
 
-## Social Media Tone
+## Contact
 
-Platforms: Instagram, TikTok (short-form demo videos), X/Twitter (witty one-liners), Reddit (r/ios, r/iphone — be genuinely helpful, not promotional).
+Questions, concerns, requests, or general feedback:
 
-**Do:** Post satisfying swipe-session clips. Before/after camera roll counts. Relatable "my camera roll has 800 dog photos" content.
+**Email:** [selects-marketing@shriansh.com]
 
-**Don't:** Post generic "check out our app!" content. Engage authentically or not at all. The photography community can smell a press release from three subreddits away.
-
----
-
-## Prohibited Claims
-
-We do not claim to:
-
-- Delete photos **permanently** without user confirmation (we don't — that's the Holding Pen's whole job)
-- Access, store, or transmit photo data off-device (we don't — but if that ever changes, update this page *first*)
-- Guarantee "best photo" selection is objectively correct — it's a smart suggestion, not a verdict
-
-If a feature doesn't exist yet, don't market it yet. Ship it, *then* talk about it.
+We are a solo-developed app. Response times may be measured in days, not hours, but we do respond.
 
 ---
 
-## Competitive Positioning
-
-The photo culling space has a few players. Here's where we stand:
-
-| | Selects | Generic Photo Manager | Manual Culling |
-|---|---|---|---|
-| Swipe-based UX | ✅ | ❌ | ❌ |
-| On-device AI analysis | ✅ | Sometimes | ❌ |
-| Burst/cluster detection | ✅ | Rarely | ❌ |
-| Privacy (no uploads) | ✅ | ⚠️ Varies | ✅ |
-| Actually enjoyable | ✅ | ❌ | Absolutely not |
-
-We are the app that makes photo culling feel less like a chore and more like a satisfying game. That's the positioning. Hold it.
-
----
-
-## Version & Release Communications
-
-Current version: **1.0** — we're new. Own it. "New" means opinionated, fast, and not weighed down by ten years of feature bloat.
-
-Release notes should follow the app's voice: specific, honest, occasionally charming. *"Fixed a bug where the deck would refuse to load photos from 2019. We don't know why 2019, either."* is more on-brand than *"Performance improvements and bug fixes."*
-
----
-
-## Legal & Compliance Reminders
-
-- Always include App Store link in promotional materials, not just the website
-- User-generated content (screenshots of the app) is welcome and encouraged — don't send cease-and-desist letters to fans
-- Do not make claims about storage savings unless you can back them up with the actual MB counter from the app
-- GDPR/CCPA: We collect no personal data. Keep it that way and keep the privacy policy updated to reflect that
-
----
-
-*Last updated: March 2026 — Selects v1.0*
-*Maintained by: Shriansh Shrivastava*
+*This policy applies to the Selects iOS application and any associated website or support channels.*
+*Selects is not affiliated with any advertising network or data broker.*
