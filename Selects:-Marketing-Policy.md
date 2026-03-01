@@ -87,20 +87,6 @@ If you are a parent or guardian and believe a child has submitted personal infor
 
 ---
 
-## Your Rights
-
-Even though we collect minimal data, you retain all applicable rights under GDPR, CCPA, and similar frameworks.
-
-| Right | How to Exercise It |
-|---|---|
-| Access | Email us. We'll tell you what (little) we have. |
-| Deletion | Email us. If we have any support correspondence, we'll delete it. |
-| Opt-out of sale | We don't sell data. There's nothing to opt out of. |
-| Data portability | Same as access — email us. |
-| Withdraw consent | Uninstall the app. Seriously, that's it — there's no account or server-side state to unwind. |
-
----
-
 ## Changes to This Policy
 
 If we ever add analytics, advertising, or any third-party data collection, we will:
@@ -117,8 +103,8 @@ We will not bury meaningful changes in a general "we updated our privacy policy"
 
 Questions, concerns, requests, or general feedback:
 
-**Email:** [your-email@domain.com]
-**GitHub Issues:** [link to repo issues]
+**Email:** [selects-marketing@shriansh.com]
+
 
 We are a solo-developed app. Response times may be measured in days, not hours, but we do respond.
 
