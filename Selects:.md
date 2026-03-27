@@ -1,85 +1,105 @@
-# Selects — Overview
+# Selects
 
-> *Because no one needs 15 shots of the same latte.*
+> *In photography, selects are the chosen few — the shots worth keeping. We help you find them.*
 
----
+Selects is an iOS app that helps you ruthlessly, intelligently, and **privately** cull your photo library down to the shots that actually matter.
 
-## What Is Selects?
-
-Your camera roll is a crime scene. The evidence: seventeen nearly-identical burst shots taken at your friend's birthday, forty-three blurry attempts at a sunset, and a growing collection of accidental pocket selfies. **Selects** is here to clean up the mess.
-
-Named after the professional photography term for "the photos that actually made the cut," Selects is an iOS app that helps you rapidly triage your photo library — group by group, swipe by swipe — until your camera roll looks like it belongs to someone who has their life together.
-
-No subscriptions. No cloud uploads. No server ever laying eyes on your blurry brunch photos. Everything runs entirely on-device.
+No subscription. No upload. No cloud. Every pixel stays on your device.
 
 ---
 
-## How It Works
+## What It Does
 
-Selects groups your photos into **clusters** — shots taken within 60 seconds of each other (i.e., "the burst where you were trying to catch the dog mid-jump"). Instead of reviewing 500 individual photos, you review *moments*. The deck shows you one cluster at a time, stacked like a contact sheet, and you make a call:
+Your Camera Roll is a crime scene. Thousands of near-identical burger photos. Seven consecutive shots of a dog that blinked in six of them. Screenshots of tweets you'll never look at again. Selects is the detective.
 
-| Gesture | What Happens |
+The app groups your photos into **clusters** — bursts of shots taken within 10 seconds of each other — and lets you swipe through them in a card deck. Keep the good stuff. Bin the rest. Move on with your life.
+
+It also runs a full **Lab diagnostic** that hunts down duplicates, blurry shots, dark frames, and disposable junk across your entire library — all without sending a single photo anywhere but the screen in front of you.
+
+---
+
+## Features
+
+### Library Review
+Swipe through your photo library cluster by cluster. Photos taken close together are shown as a group so you can judge them in context — not in isolation.
+
+- **Clean Mode** — review and delete
+- **Curate Mode** — review and add keepers to an album
+- **Full-screen viewer** — inspect before you decide
+- **Undo** — 10-second grace period before anything is final
+
+### Smart Filters
+Surface exactly what you want to review. Selects uses Apple's Vision framework — on your device, using your Neural Engine — to classify every photo by content.
+
+Filter by: `Food · Drinks · People · Pets · Screenshots · Selfies · Documents · Landscapes · Sunsets · Sports · Night · Beach · Architecture · Art · Travel · Events · Flowers · Baby · Snow · Water · Mountains · Fashion · Indoor · Outdoor · Sky · Text · Clusters · Videos`
+
+No image ever leaves your phone to make this happen. Not one.
+
+### Heavy Hitters
+Find the files eating your storage alive. Heavy Hitters surfaces your largest media files so you can reclaim gigabytes without wading through your entire library.
+
+### Lab Diagnostics
+A quarterly or yearly deep scan of your library that identifies:
+
+| Category | What It Finds |
 |---|---|
-| **Swipe Up** | 🗑️ Cluster goes to the Trash Holding Pen |
-| **Swipe Down** | ✅ Cluster goes to the Keep Bin |
-| **Tap** | 🔍 Open the cluster to pick individual shots |
-| **Pinch** | 📅 Jump to the Archive Heatmap |
+| **Duplicates & Similars** | Pixel-level near-matches using Vision feature prints |
+| **Clutter** | Blurry frames, dark/underexposed shots, low-quality captures |
+| **Disposable Media** | Screenshots, receipts, and other throwaway captures |
 
-It's like Tinder, but for the seventeen identical photos you took of your food.
+Results are cached — you can pause, close the app, and pick up exactly where you left off.
 
----
+### Archive
+A visual heatmap of your entire library across years. See where your photos are dense, jump to a specific month, and kick off a focused review from any point in time.
 
-## The Secret Weapon: On-Device AI
-
-Before you even see a cluster, Selects has already done its homework. A silent AI analysis pipeline (powered by Apple's Vision framework, running entirely on your device) evaluates every photo for:
-
-- **Blur** — because the moment was fleeting but the motion blur is forever
-- **Blink detection** — someone's eyes were closed. Not you. The photo.
-- **Aesthetic score** — an attention-based saliency model proxies for "this one looks better than the others"
-- **Document & receipt tagging** — for the running archive of parking tickets you've been meaning to delete
-
-The result: by the time you swipe, the **best photo in each cluster is already on top**. The hero photo earns a yellow border. It worked hard for it.
+### The Bin
+Nothing is gone until you say it's gone. Every deletion lands in the Bin first. Restore anything individually or in full clusters — or empty the Bin when you're satisfied.
 
 ---
 
-## Key Features
+## Privacy, By Design
 
-### Nothing Is Deleted Until You Say So
-Swiping to trash doesn't delete anything. Trashed photos land in a **Holding Pen** — a 2-column grid where you can rescue individual photos before pulling the trigger on permanent deletion. The safety net is intentional. You're allowed to change your mind.
+This isn't a privacy policy. It's a technical fact:
 
-### The Keep Bin
-Photos you swipe to keep land in a staging area, not your library. Review them, change your mind, send them back to the deck. The workflow is non-destructive in both directions.
+**Selects has no servers.** There is no backend. There is no account to create. There is no API call that sends your photos anywhere.
 
-### Archive Heatmap
-A calendar-style **photo density heatmap** visualising every year of your library as a grid of days, shaded by how many photos you took. That one suspiciously dark month in 2019? Tap it. The entire deck jumps to that date. Turns out time travel is mostly useful for confronting old photo bloat.
+Every AI classification, every duplicate fingerprint, every blur detection — all of it runs on your iPhone using Apple's on-device Vision and Core ML frameworks. The Neural Engine on your device does the heavy lifting. We just ask it nicely.
 
-### Real-Time Space Tracker
-A live HUD at the top of the screen tells you exactly how much space is waiting to be freed. Watching the megabytes climb as you swipe is, frankly, more satisfying than it has any right to be.
-
-### Cluster Detail View
-Not ready to commit? Tap any cluster to open every shot in a scrollable grid. All photos start selected. Deselect the ones you want gone. The action button adapts in real time:
-
-- **Keep All** — you liked every shot (overachiever)
-- **Keep N & Bin N** — a measured, responsible choice
-- **Delete All** — a bold move, and the carpet does look good
+When you grant photo library access, your photos stay exactly where they are. We read them to analyze them. We never move them off your device.
 
 ---
 
-## Design Philosophy
+## How It Works (Under the Hood)
 
-Selects is unapologetically dark mode. The typography is **American Typewriter Bold** — a deliberate nod to the contact-sheet aesthetic of analogue photography. The colour language is simple: **indigo** for navigation, **red** for trash, **green** for keeps, **yellow** for heroes.
+For the technically curious:
 
-The app is built for photographers — amateur, hobbyist, or anyone who shoots in bursts and has been quietly afraid of their camera roll for the past three years.
+- **Clustering**: Photos taken within 10 seconds of each other are grouped into a single card
+- **Classification**: `VNClassifyImageRequest` maps each photo to one of 28+ semantic tags
+- **Duplicate detection**: `VNGenerateImageFeaturePrintRequest` generates vector fingerprints; Euclidean distance finds near-matches
+- **Blur detection**: Motion blur identified as a classification signal, not a separate model call
+- **Concurrency**: Vision jobs are capped (1–4 concurrent ops depending on device) to prevent Neural Engine saturation — the cause of the infamous "3-second lag" you've seen in lesser apps
+- **Storage awareness**: iCloud Optimize Storage is handled gracefully; tiny placeholder images are never misidentified as duplicates
+
+All processing is priority-queued: visible cards get analyzed first, background work fills idle cycles.
 
 ---
 
-## Technical Bits (For the Curious)
+## Supported Devices
 
-- **SwiftUI** throughout, targeting iOS 17+
-- **Photos framework** for library access and edits
-- **Vision framework** for all AI analysis (face landmarks, image classification, saliency)
-- **Zero network requests** — your photos never leave your device
-- **`SelectsEngine`** — a central state machine managing clusters, holding pens, analysis results, and heatmap cache
+- iPhone (iOS 17+)
+- iPad (iOS 17+) — grid layout optimized for larger screens
+
+---
+
+## Getting Started
+
+1. Open Selects and grant photo library access (or a limited selection — your call)
+2. Start with **Library Review** for everyday maintenance
+3. Run **Lab Diagnostics** for a deep clean
+4. Check **Heavy Hitters** when you need storage fast
+5. Use **Archive** to travel back in time and review old photo periods
+
+The Bin is always there if you change your mind.
 
 ---
 
