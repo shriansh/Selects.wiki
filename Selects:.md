@@ -31,7 +31,6 @@ Swipe through your photo library cluster by cluster. Photos taken close together
 ### Smart Filters
 Surface exactly what you want to review. Selects uses Apple's Vision framework — on your device, using your Neural Engine — to classify every photo by content.
 
-Filter by: `Food · Drinks · People · Pets · Screenshots · Selfies · Documents · Landscapes · Sunsets · Sports · Night · Beach · Architecture · Art · Travel · Events · Flowers · Baby · Snow · Water · Mountains · Fashion · Indoor · Outdoor · Sky · Text · Clusters · Videos`
 
 No image ever leaves your phone to make this happen. Not one.
 
